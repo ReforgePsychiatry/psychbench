@@ -1,0 +1,22 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install pytest
+        run: pip install pytest
+      - name: Run unit & benchmark tests
+        run: PYTHONPATH=. pytest -v
+      - name: Verify public dev manifest & demo gate
+        run: |
+          python3 -m psychbench verify-manifest
+          python3 -m psychbench demo --check-gate

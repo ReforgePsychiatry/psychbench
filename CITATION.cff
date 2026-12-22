@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this benchmark or software, please cite it as below."
+title: "psychbench: Longitudinal Psychiatric Record Reconciliation Benchmark"
+version: "0.2.0"
+date-released: "2026-12-22"
+license: "MIT"
+repository-code: "https://github.com/ReforgePsychiatry/psychbench"
+authors:
+  - family-names: "Dionne"
+    given-names: "Michael R."
+    affiliation: "Reforge Psychiatry LLC"
+keywords:
+  - clinical-ai
+  - ai-safety
+  - psychiatry
+  - llm-evaluation
+  - longitudinal-reasoning
+  - synthetic-data

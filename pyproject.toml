@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "psychbench"
+version = "0.2.0"
+description = "Longitudinal psychiatric record reconciliation benchmark with deterministic fail-closed safety gates (100% synthetic, zero PHI)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+psychbench = "psychbench.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["psychbench*"]
